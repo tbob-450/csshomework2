@@ -1,0 +1,94 @@
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    margin: 0;
+}
+
+/* Header */
+header {
+    background: #333;
+    padding: 10px;
+}
+
+/* Skip link */
+.skip-link {
+    display: inline-block;
+    color: white;
+    margin-bottom: 10px;
+}
+
+/* Navigation */
+nav {
+    background: #444;
+    display: inline-block;
+    width: 80%;
+    vertical-align: top;
+}
+
+nav ul {
+    display: inline-block;
+    vertical-align: top;
+    margin: 10px;
+    padding-left: 25px;
+}
+
+/* Only images inside the navigation */
+nav img {
+    width: 10%;
+    position: relative;
+    top: 20px;
+}
+
+/* Main */
+main {
+    background: #f5f5f5;
+    font-size: 18px;
+    padding: 10px;
+}
+
+/* Footer */
+footer {
+    background: #333;
+    padding: 10px;
+}
+
+/*
+li {
+    display: inline-block;
+    width: 120px;
+}
+*/
+
+/* Heading 1 */
+h1 {
+    text-align: center;
+    font-family: Georgia, serif;
+    color: white;
+}
+
+/* Paragraph */
+p {
+    line-height: 1.6;
+}
+
+/* Grid */
+.grid {
+    display: grid;
+    grid-template-columns: 40% 40%;
+    justify-content: space-around;
+    align-items: center;
+    row-gap: 20px;
+}
+
+/* Only images inside the grid */
+.grid img {
+    width: 100%;
+}
+
+/* Flex */
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
